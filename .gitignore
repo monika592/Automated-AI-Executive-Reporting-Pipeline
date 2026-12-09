@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.pyc
+weekly_chart.png
